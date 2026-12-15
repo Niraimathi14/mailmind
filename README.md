@@ -3,8 +3,6 @@
 MailMind connects to a user's mailbox over IMAP, then sorts, prioritizes and summarizes every email in real time.
 Each person has their own account and sees only their own mail.
 
-**Live demo:** _add your link here after deploying_
-
 ## Features
 
 - **Accounts:** register, login, logout, change password, delete account (removes all data)
